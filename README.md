@@ -5,6 +5,8 @@ Beta builds of **AE4JC VHF+ Companion** for Android phones without Google Play. 
 > Official builds come only from this repository by Matthew Foutch, AE4JC. Check the signing certificate fingerprint against the one posted at [ae4jc.com/vhf-plus-signing](https://www.ae4jc.com/vhf-plus-signing/) before installing.
 >
 > Signing certificate SHA-256: `e91fddff2ce145440a8a5315538e78e24ba74a938f0aa47afdd04a60a5ed0a56`
+>
+> Where official builds come from, and how to report a fake: [OFFICIAL-SOURCE.md](OFFICIAL-SOURCE.md).
 
 ## What it does and doesn't do
 
