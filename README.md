@@ -55,7 +55,7 @@ Sideload builds use their own app ID and signing key, separate from the Google P
 
 ## Reporting bugs
 
-Use the app's event-log share and send it with a short note about your phone, Android version, dongle and what happened. Send it through [ae4jc.com/contact](https://www.ae4jc.com/contact/).
+In the app, open the ⋮ menu and tap **Share event log**. Email it with a short note about your phone, Android version, dongle and what happened to **AE4JC@ae4jc.com**, or send it through [ae4jc.com/contact](https://www.ae4jc.com/contact/).
 
 ## License
 
